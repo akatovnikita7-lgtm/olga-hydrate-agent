@@ -35,7 +35,9 @@ class TestManifest(BaseModel):
 
 
 @server.tool()
-def read_case_manifest(case_id: str, trace_id: str) -> Annotated[CallToolResult, TestManifest]:
+def read_case_manifest(
+    case_id: str, trace_id: str, call_id: str | None = None,
+) -> Annotated[CallToolResult, TestManifest]:
     """Вернуть тестовый манифест для проверки транспорта."""
     if case_id != CASE:
         message = "Сценарий отсутствует в тестовом манифесте."
@@ -73,7 +75,7 @@ async def slow_tool() -> dict[str, bool]:
 
 @server.tool()
 def prepare_scenario(case_id: str, event_time_s: float, transition_s: float,
-                     end_time_s: float, trace_id: str) -> dict[str, object]:
+                     end_time_s: float, trace_id: str, call_id: str | None = None) -> dict[str, object]:
     """Подготовить неизменяемый тестовый план в текущей сессии."""
     parameters = dict(event_time_s=event_time_s, transition_s=transition_s, end_time_s=end_time_s)
     if case_id != CASE or parameters != SCHEDULE:
@@ -90,7 +92,7 @@ def prepare_scenario(case_id: str, event_time_s: float, transition_s: float,
 
 
 @server.tool()
-def start_run(plan_id: str, approval_token: str, trace_id: str) -> dict[str, str]:
+def start_run(plan_id: str, approval_token: str, trace_id: str, call_id: str | None = None) -> dict[str, str]:
     """Запустить тестовый план один раз после подтверждения."""
     plan = plans[plan_id]
     canonical = json.dumps(plan, sort_keys=True, separators=(",", ":"))
@@ -102,7 +104,7 @@ def start_run(plan_id: str, approval_token: str, trace_id: str) -> dict[str, str
 
 
 @server.tool()
-def get_run_status(run_id: str, trace_id: str) -> dict[str, str]:
+def get_run_status(run_id: str, trace_id: str, call_id: str | None = None) -> dict[str, str]:
     """Вернуть очередное состояние синтетического запуска."""
     state = runs[run_id]
     if state["trace_id"] != trace_id:
@@ -138,7 +140,7 @@ def write_plot(path, times, series, unit):
 
 
 @server.tool()
-def read_run_results(run_id: str, trace_id: str) -> dict[str, object]:
+def read_run_results(run_id: str, trace_id: str, call_id: str | None = None) -> dict[str, object]:
     """Вернуть явно синтетические ряды и графики завершённого тестового запуска."""
     state = runs[run_id]
     if state["trace_id"] != trace_id or state["status"] != "SUCCEEDED":

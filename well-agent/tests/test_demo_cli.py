@@ -2,14 +2,15 @@ import asyncio
 import json
 from argparse import Namespace
 from pathlib import Path
-from unittest.mock import Mock
+from unittest.mock import AsyncMock, Mock
 
 import pytest
 
 from scripts.demo import run_one
 from src.agent import loop
 from src.agent.journal import Journal
-from src.agent.schemas import BenchContext, RequestIntent
+from src.agent.run_flow import run_plan
+from src.agent.schemas import BenchContext, RequestIntent, ScenarioSchedule, ValidatedRequest
 from src.agent.tools import McpGatewayError, McpToolGateway
 
 
@@ -42,6 +43,8 @@ def test_demo_decision_controls_run(tmp_path, monkeypatch, decision, outcome, ex
     ask.assert_called_once()
     rows = events(tmp_path)
     calls = [row for row in rows if row["component"] == "mcp" and row["event"] == "call"]
+    assert all(row["arguments"]["call_id"] == row["call_id"] for row in calls)
+    assert len({row["call_id"] for row in calls}) == len(calls)
     names = [row["tool"] for row in calls]
     assert names[:2] == ["read_case_manifest", "prepare_scenario"]
     [approval] = [row for row in rows if row["event"] == "approval_decision"]
@@ -115,3 +118,52 @@ def test_cli_logs_refusal_before_mcp(tmp_path, monkeypatch):
     assert check["rejection"]["field"] == "event_time_s"
     assert not any(row["component"] == "mcp" for row in rows)
     ask.assert_not_called()
+
+
+@pytest.mark.parametrize(("poll_interval", "expected_polls"), [(0.001, 1), (60, 0)])
+def test_execute_timeout_preserves_run_and_stops_polling(
+    tmp_path, monkeypatch, poll_interval, expected_polls,
+):
+    monkeypatch.setenv("OLGA_APPROVAL_SECRET", "test-approval")
+    schedule = ScenarioSchedule(event_time_s=172800, transition_s=60, end_time_s=345600)
+    request = ValidatedRequest(
+        case_id="mbsnu_bypass_96h", model_fingerprint="test-fingerprint", schedule=schedule,
+        parameter_sources={}, requested_outputs=[],
+    )
+    journal = Journal(tmp_path, "")
+    output = []
+
+    async def call(name, arguments, *, check_schema):
+        assert check_schema and arguments["trace_id"] == journal.trace_id
+        assert arguments["call_id"]
+        if name == "prepare_scenario":
+            return {
+                "trace_id": journal.trace_id, "case_id": request.case_id, "plan_id": "plan_test",
+                "model_fingerprint": request.model_fingerprint,
+                "normalized_parameters": {**schedule.model_dump(), "transition_end_s": 172860},
+                "adapter_mode": "fake", "model_id": "mock", "actions": [], "ready_to_run": True,
+            }
+        if name == "start_run":
+            assert arguments["approval_token"]
+            return {"trace_id": journal.trace_id, "run_id": "run_test", "state": "RUNNING"}
+        assert name == "get_run_status" and arguments["run_id"] == "run_test"
+        await asyncio.sleep(60)
+
+    session = Mock(call_tool=AsyncMock(side_effect=call))
+    outcome = asyncio.run(run_plan(
+        session, request, journal, Mock(return_value="да"), output.append,
+        poll_interval=poll_interval, timeout=0.1,
+    ))
+
+    assert outcome == "timeout"
+    assert journal.run_id == "run_test"
+    assert any("run_id=run_test" in line and "RUNNING" in line for line in output)
+    calls = session.call_tool.await_args_list
+    assert [call.args[0] for call in calls] == [
+        "prepare_scenario", "start_run", *(["get_run_status"] * expected_polls),
+    ]
+    rows = events(tmp_path)
+    [timeout] = [row for row in rows if row["event"] == "wait_timeout"]
+    assert (timeout["run_id"], timeout["last_status"]) == ("run_test", "RUNNING")
+    logged_calls = [row for row in rows if row["component"] == "mcp" and row["event"] == "call"]
+    assert [row["call_id"] for row in logged_calls] == [call.args[1]["call_id"] for call in calls]

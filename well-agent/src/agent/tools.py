@@ -1,7 +1,6 @@
 """Синхронный шлюз агента к локальному MCP-серверу по stdio."""
 
 import asyncio
-import os
 import sys
 from collections.abc import AsyncIterator, Awaitable, Callable, Iterator, Sequence
 from concurrent.futures import ThreadPoolExecutor
@@ -20,9 +19,10 @@ from mcp.types import CallToolResult, PaginatedRequestParams, TextContent
 from referencing import Registry
 from referencing.exceptions import Unresolvable
 
+from .config import server_environment
+
 
 _PROJECT_DIR = Path(__file__).resolve().parents[2]
-_SERVER_ENV = ("SIMULATOR_NAME", "SIMULATOR_MODEL_PATH", "PYTHONDONTWRITEBYTECODE")
 _Result = TypeVar("_Result")
 
 
@@ -134,6 +134,13 @@ class McpToolSession:
             raise McpGatewayError(
                 "INVALID_TOOL_RESULT", f"Инструмент {name} должен вернуть структурированный объект."
             )
+        if payload.get("ok") is False:
+            error = payload.get("error")
+            if not isinstance(error, dict):
+                raise McpGatewayError("INVALID_TOOL_RESULT", f"Некорректная ошибка инструмента {name}.")
+            raise McpGatewayError(
+                error.get("code", "TOOL_ERROR"), error.get("message", f"Ошибка инструмента {name}."), error,
+            )
         return payload
 
 
@@ -168,7 +175,7 @@ class McpToolGateway:
             command=sys.executable,
             args=self._server_args,
             cwd=_PROJECT_DIR,
-            env={name: os.environ[name] for name in _SERVER_ENV if name in os.environ},
+            env=server_environment(),
         )
         stack = AsyncExitStack()
         try:
