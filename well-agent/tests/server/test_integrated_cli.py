@@ -30,6 +30,24 @@ def test_integrated_run(kit, tmp_path, monkeypatch, decision, behavior, expected
     output=[]
     assert run_one('Запусти обход МБСНУ', context, args, lambda _: decision, output.append) == expected
     assert not (kit/'case1_obhod.out').exists()
+    client_events = [
+        json.loads(line)
+        for path in (tmp_path/'client-logs').glob('*.jsonl')
+        for line in path.read_text(encoding='utf-8').splitlines()
+    ]
+    server_events = [
+        json.loads(line)
+        for line in (tmp_path/'server-logs/server.jsonl').read_text(encoding='utf-8').splitlines()
+    ]
+    server_calls = {
+        event['call_id']: event for event in server_events
+        if event['event'] == 'tool_call_received'
+    }
+    for event in client_events:
+        if event['event'] == 'call' and event['component'] == 'mcp':
+            received = server_calls[event['call_id']]
+            assert received['trace_id'] == event['trace_id']
+            assert received['tool'] == event['tool']
     runs=list((tmp_path/'runs').glob('run_*'))
     if decision == 'нет':
         assert runs == []
@@ -42,6 +60,8 @@ def test_integrated_run(kit, tmp_path, monkeypatch, decision, behavior, expected
         assert len(summary['metrics'])==20
         assert (runs[0]/'model/analysis/overview.png').is_file()
         assert (runs[0]/'model/analysis/series.csv').is_file()
+        assert (runs[0]/'model/analysis/results.xlsx').is_file()
+        assert any(a['kind'] == 'excel_workbook' for a in summary['artifacts'])
     for path in (tmp_path/'client-logs').glob('*.jsonl'):
         assert 'integration-secret' not in path.read_text()
         assert 'integration-llm-key' not in path.read_text()

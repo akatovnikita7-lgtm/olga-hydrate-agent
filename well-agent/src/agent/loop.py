@@ -9,7 +9,7 @@ from pydantic import ValidationError
 from .intent import parse_request
 from .journal import Journal
 from .llm import LlmError
-from .schemas import AgentResult, BenchContext, CaseManifest, ToolCall
+from .schemas import AgentResult, BenchContext, CaseManifest, ScenarioSchedule, ToolCall
 from .tools import McpGatewayError, McpToolGateway, ToolGateway
 from .validation import ManifestError, RequestRefused, normalize_times, resolve_request, select_case, validate_manifest
 
@@ -35,7 +35,7 @@ class EngineeringAgent:
                 journal.write("intent", result=intent)
             explicit_times = normalize_times(intent)
             case_id = select_case(intent, self.context.mcp_case_id)
-            arguments = {"case_id": case_id, "trace_id": trace_id}
+            arguments = {"case_id": case_id, "trace_id": trace_id, "call_id": uuid4().hex}
             call = ToolCall(tool="read_case_manifest", arguments=arguments)
             trace.append(call)
             mcp_call = journal.call("mcp", call.tool, arguments) if journal else nullcontext({})
@@ -43,15 +43,7 @@ class EngineeringAgent:
                 payload = self.tools.call_tool(call.tool, arguments, check_schema=True)
                 response["result"] = payload
             if "manifest" in payload:
-                kit = payload.get("kit", {})
-                if kit.get("status") != "ok":
-                    error = kit.get("error", {})
-                    raise McpGatewayError(error.get("code", "INVALID_KIT"), error.get("message", "Комплект модели не готов."))
-                raw = payload["manifest"]
-                payload = {**raw, "schedule": {k: raw["schedule"][k] for k in
-                    ("event_time_s", "transition_s", "end_time_s")},
-                    "model_fingerprint": payload["model_fingerprint"],
-                    "trace_id": payload["trace_id"], "mode": payload["adapter_mode"]}
+                payload = _manifest_payload(payload)
             manifest = CaseManifest.model_validate(payload)
             validate_manifest(manifest, case_id, trace_id)
             call.result = manifest.model_dump(mode="json")
@@ -91,6 +83,30 @@ class EngineeringAgent:
             trace=trace,
             validated_request=validated,
         )
+
+
+def _manifest_payload(payload: dict) -> dict:
+    """Привести ответ адаптера OLGA к схеме манифеста агента."""
+    kit = payload.get("kit")
+    if not isinstance(kit, dict):
+        raise ManifestError("MCP не вернул сведения о комплекте модели.")
+    if kit.get("status") != "ok":
+        error = kit.get("error") or {}
+        raise McpGatewayError(
+            error.get("code", "INVALID_KIT"),
+            error.get("message", "Комплект модели не готов."),
+        )
+    manifest = payload["manifest"]
+    schedule = manifest.get("schedule") if isinstance(manifest, dict) else None
+    if not isinstance(schedule, dict):
+        raise ManifestError("MCP не вернул расписание в манифесте модели.")
+    return {
+        **manifest,
+        "schedule": {name: schedule.get(name) for name in ScenarioSchedule.model_fields},
+        "model_fingerprint": payload.get("model_fingerprint"),
+        "trace_id": payload.get("trace_id"),
+        "mode": payload.get("adapter_mode"),
+    }
 
 
 def build_agent(context: BenchContext) -> EngineeringAgent:

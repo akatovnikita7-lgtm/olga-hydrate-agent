@@ -63,7 +63,8 @@ class Journal:
 
     @contextmanager
     def call(self, component, tool, arguments):
-        fields = dict(component=component, tool=tool, call_id=uuid4().hex)
+        call_id = arguments.get("call_id") if component == "mcp" else None
+        fields = dict(component=component, tool=tool, call_id=call_id or uuid4().hex)
         self.write("call", arguments=arguments, **fields)
         started = monotonic()
         response = {}

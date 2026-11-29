@@ -1,8 +1,11 @@
 {
+  "_comment": "Проверено 21.11.2026 на OLGA 2021.2.0.32322 (run_8b9267bc...). Путь к exe проверьте на своём компьютере. approval_secret сюда не пишите: только OLGA_APPROVAL_SECRET в .env.",
   "adapter_mode": "real",
   "case_kit_dir": "C:/OLGA_data/MBSNU",
-  "launcher": "<ПРОВЕРЕННЫЙ путь к исполняемому файлу OLGA>",
-  "launcher_args": ["{input}"],
+  "launcher": "C:/Program Files/Schlumberger/OLGA 2021.2.0/OlgaExecutables/OLGA-2021.2.0.exe",
+  "launcher_args": [
+    "{input}"
+  ],
   "runs_root": "C:/OLGA_data/runs",
   "log_dir": "C:/OLGA_data/logs",
   "run_timeout_s": 3600,

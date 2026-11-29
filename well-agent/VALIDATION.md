@@ -16,3 +16,28 @@ Integrated source heads:
 - feat/results-analysis: 2a57bda33ac02b461c09c18d23701d225ccf660d
 
 Main fixes: protocol mapping, adapter errors, solver environment forwarding, actual execution CLI, HMAC approval, adapter-to-analysis entry point, archive analysis CLI, Windows setup/run wrappers, missing dependencies, tests and instructions. The formerly import-executed test_reader is preserved as scripts/legacy_analysis_example.py; the supported path-independent exporter is scripts/analyze_export.py.
+
+## Version 2 integration — 2026-11-29
+
+Base: edfff12, the previous integrated Excel build.
+Merged source heads: 4eeff9c (client), 6af1dda (adapter finish), d6aab5d (results validation).
+
+The combined suite `python -m pytest tests test_analysis.py test_check_data.py -q`
+passed 128 tests in 46.51 seconds. One upstream AnyIO/pytest deprecation warning.
+The integration test additionally checks matching client/server call_id, trace_id
+and tool names, plus the Excel artifact after an MCP run.
+
+The user's historical case1_obhod(1).tpl was analyzed again. All 299 comparison
+values match the previous exporter within a numerical check of 1e-12.
+results.xlsx contains four sheets, 299 comparison rows, 34,561 time samples,
+and numeric values as Excel numbers. Both plots and the CSV exports are present.
+
+This version was tested on Linux with a fake solver and mocked LLM responses.
+The real Windows/OLGA run documented in docs/olga_adapter.md belongs to the earlier
+build reviewed by the colleague. The merged version needs an end-to-end run on the
+target Windows installation.
+
+Conflict resolutions preserve the current server and Excel exporter, use the
+updated client implementation, and omit the obsolete simulator stub test.
+The old six-hour warning-only behavior is replaced with the colleague's explicit
+timeout result. The default limit is six hours for the real execution CLI.

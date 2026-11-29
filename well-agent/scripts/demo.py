@@ -1,4 +1,4 @@
-"""CLI валидации и тестового прогона сценария обхода МБСНУ."""
+"""CLI валидации и запуска сценария обхода МБСНУ."""
 import argparse
 import asyncio
 import math
@@ -8,9 +8,9 @@ from tempfile import TemporaryDirectory
 
 from src.agent.config import load_context
 from src.agent.demo_flow import run_test_plan
-from src.agent.run_flow import run_plan
 from src.agent.journal import Journal
 from src.agent.loop import build_agent
+from src.agent.run_flow import run_plan
 from src.agent.tools import McpGatewayError, McpToolGateway
 
 
@@ -22,9 +22,11 @@ def positive_seconds(value):
 
 
 def run_one(request, context, args, ask=input, show=print):
+    execute = getattr(args, "execute", False)
     journal = Journal(args.log_dir, context.llm_api_key)
     show(f"trace_id={journal.trace_id}\nЖурнал {journal.path}")
-    journal.write("request", text=request, mode="test" if args.test_mcp else ("run" if getattr(args, "execute", False) else "validation"))
+    mode = "run" if execute else "validation"
+    journal.write("request", text=request, mode="test" if args.test_mcp else mode)
     outcome = "error"
     try:
         with TemporaryDirectory() as temp:
@@ -44,8 +46,12 @@ def run_one(request, context, args, ask=input, show=print):
             if result.validated_request:
                 for field, source in result.validated_request.parameter_sources.items():
                     show(f"{field} — {source}")
-            if result.status == "ok" and (args.test_mcp or getattr(args, "execute", False)):
-                gateway = McpToolGateway(server_args=context.mcp_server_args, timeout_s=context.mcp_timeout_s)
+            if result.status == "ok" and (args.test_mcp or execute):
+                gateway = McpToolGateway(
+                    server_url=context.mcp_server_url,
+                    server_args=context.mcp_server_args,
+                    timeout_s=context.mcp_timeout_s,
+                )
 
                 async def continue_request():
                     async with gateway.session() as session:
@@ -70,15 +76,22 @@ def run_one(request, context, args, ask=input, show=print):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--request", help="Один запрос вместо интерактивного цикла")
-    parser.add_argument("--execute", action="store_true", help="Выполнить план через настроенный адаптер OLGA")
-    parser.add_argument("--test-mcp", action="store_true", help="Использовать отдельный тестовый MCP-процесс")
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--test-mcp", action="store_true", help="Использовать отдельный тестовый MCP-процесс")
+    mode.add_argument("--execute", action="store_true", help="Выполнить план через настроенный адаптер OLGA")
     parser.add_argument("--test-outcome", choices=["success", "stuck", "failed", "cancelled"], default="success")
-    parser.add_argument("--poll-interval", type=positive_seconds, default=10)
-    parser.add_argument("--timeout", type=positive_seconds, default=21600)
+    parser.add_argument("--poll-interval", type=positive_seconds, help="Интервал опроса в секундах")
+    parser.add_argument("--timeout", type=positive_seconds, help="Предел ожидания статуса в секундах")
     parser.add_argument("--log-dir", type=Path, default=Path(__file__).resolve().parents[1] / "logs")
     args = parser.parse_args()
+    if args.poll_interval is None:
+        args.poll_interval = 10 if args.execute else 0.5
+    if args.timeout is None:
+        args.timeout = 21600 if args.execute else 30
     try:
         context = load_context()
+        if args.execute and context.mcp_timeout_s is None:
+            context = context.model_copy(update={"mcp_timeout_s": 120})
         if args.request is not None:
             return 0 if run_one(args.request, context, args) == "ok" else 1
         while True:

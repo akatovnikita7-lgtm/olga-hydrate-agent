@@ -5,6 +5,7 @@ import json
 from collections.abc import Callable
 from time import monotonic
 from typing import Literal
+from uuid import uuid4
 
 from anyio import fail_after
 from pydantic import BaseModel, ConfigDict, Field, FiniteFloat, ValidationError
@@ -64,7 +65,7 @@ async def run_test_plan(
 ) -> str:
     """Показать проверенный план, получить решение и дождаться тестового результата."""
     async def call(name, arguments, schema):
-        arguments = {**arguments, "trace_id": journal.trace_id}
+        arguments = {**arguments, "trace_id": journal.trace_id, "call_id": uuid4().hex}
         with journal.call("mcp", name, arguments) as response:
             raw = await session.call_tool(name, arguments, check_schema=True)
             try:
