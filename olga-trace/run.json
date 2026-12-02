@@ -1,0 +1,37 @@
+{
+  "run_id": "run_df12d4b195694436a5a40b208ccb9dba",
+  "plan_id": "plan_53a7105631dc49999599754e4af5a8b4",
+  "case_id": "mbsnu_bypass_96h",
+  "trace_id": "bf9afc0e7d544f7f80785c4e09515954",
+  "start_trace_id": "bf9afc0e7d544f7f80785c4e09515954",
+  "model_fingerprint": "sha256:d445bb587e338ce8ada60b3d850b68d7ea8aa41005b4d0eb92c9f5fdad586af6",
+  "adapter_mode": "real",
+  "adapter_version": "olga-adapter/0.1.0",
+  "state": "SUCCEEDED",
+  "created_at": "2026-11-29T17:51:06Z",
+  "created_epoch": 1795974666.6423051,
+  "started_at": "2026-11-29T17:51:06Z",
+  "finished_at": "2026-11-29T18:05:09.332Z",
+  "exit_code": 0,
+  "pid": 23588,
+  "error": null,
+  "started_epoch": 1795974666.6877692,
+  "argv": [
+    "C:\\Program Files\\Schlumberger\\OLGA 2021.2.0\\OlgaExecutables\\OLGA-2021.2.0.exe",
+    "case1_obhod.genkey"
+  ],
+  "safe_argv": [
+    "OLGA-2021.2.0.exe",
+    "case1_obhod.genkey"
+  ],
+  "launcher_exited_at": "2026-11-29T18:05:09.311Z",
+  "outputs": {
+    "out_exists": true,
+    "trend_exists": true,
+    "normal_stop": true,
+    "trend_last_time_s": 345600.6,
+    "trend_complete": true,
+    "outputs_fresh": true,
+    "out_mtime_age_s": 0.6
+  }
+}

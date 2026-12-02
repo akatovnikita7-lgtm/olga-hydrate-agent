@@ -1,0 +1,2224 @@
+
+
+
+     **************************************************************
+     *                                                            *
+     *                                                            *
+     *    XXXXXXX     XXX               XXXXXXX        XXXXXXX    *
+     *   XX     XX    XXX              XX     XX      XX     XX   *
+     * XXX       XXX  XXX            XXX       XXX  XXX       XXX *
+     * XXX       XXX  XXX            XXX            XXX       XXX *
+     * XXX       XXX  XXX            XXX   XXXXXXX  XXXXXXXXXXXXX *
+     * XXX       XXX  XXX            XXX       XXX  XXX       XXX *
+     * XXX       XXX  XXX            XXX       XXX  XXX       XXX *
+     *   XX     XX    XXX              XX     XX    XXX       XXX *
+     *    XXXXXXX     XXXXXXXXXXXXX     XXXXXXX     XXX       XXX *
+     *                                                            *
+     *                                                            *
+     **************************************************************
+
+
+
+     A  T R A N S I E N T,  O N E  D I M E N S I O N A L  M O D E L
+
+     F O R  T H R E E - P H A S E  F L O W  I N  P I P E L I N E S
+
+
+
+     DELIVERED BY    :   Schlumberger
+
+     VERSION         :   OLGA 2021.2.0.32322
+
+     SUPPORT         :   customercarecenter@slb.com
+
+     DATE            :   26-11-29
+
+     PROJECT         :   
+     TITLE           :   
+     AUTHOR          :   
+     CASE NAME       :   C:\Users\Grigory Meleshko\Desktop\olga-agent2\olga-agent2\well-agent\runs\run_df12d4b195694436a5a40b208ccb9dba\model\case1_obhod
+     INPUT FILE      :   case1_obhod.genkey
+     PVT FILE        :   ./Novosam_T1_HeaderFix.tab
+
+     FLOWMODEL       :   OLGA HD
+
+     CPU CORES USED  :   8
+     CORES AVAILABLE :   16
+     PHYSICAL CPUs   :   8
+
+     ARGUMENTS       :  ''
+
+
+INFO Internal node with label 'MBSNU IN' is assigned default volume (0.0294524 m3)
+INFO Internal node with label 'MBSNU OUT' is assigned default volume (0.20944 m3)
+INFO Internal node with label 'NODE_9' is assigned default volume (0.0589049 m3)
+
+*****************************************************
+      Results at Simulation Time: 0s
+*****************************************************
+
+
+
+Time step information:
+
+--*++*-- Time: 0.000e+00s. Step no: 0/576. Current step-size: 6.000e+02s --*++*--
+
+
+---------------------------
+Variables for FlowPath: AGZU 4 - MBSNU
+---------------------------
+
+
+
+
+Variables in control volumes:
+
+
+Variables at control volume boundaries:
+
+
+
+Wall information from each control volume:
+
+
+Mass error information:
+
+
+
+
+
+---------------------------
+Variables for FlowPath: AGZU 60,7 - AGZU 4
+---------------------------
+
+
+
+
+Variables in control volumes:
+
+
+Variables at control volume boundaries:
+
+
+
+Wall information from each control volume:
+
+
+Mass error information:
+
+
+
+
+
+---------------------------
+Variables for FlowPath: AGZU 6 - AGZU 4
+---------------------------
+
+
+
+
+Variables in control volumes:
+
+
+Variables at control volume boundaries:
+
+
+
+Wall information from each control volume:
+
+
+Mass error information:
+
+
+
+
+
+---------------------------
+Variables for FlowPath: MBSNU TUBE
+---------------------------
+
+
+
+
+Variables in control volumes:
+
+
+Variables at control volume boundaries:
+
+
+
+Wall information from each control volume:
+
+
+Mass error information:
+
+
+
+
+
+---------------------------
+Variables for FlowPath: BYPASS
+---------------------------
+
+
+
+
+Variables in control volumes:
+
+
+Variables at control volume boundaries:
+
+
+
+Wall information from each control volume:
+
+
+Mass error information:
+
+
+
+
+
+---------------------------
+Variables for FlowPath: SEPARATOR TUBE
+---------------------------
+
+
+
+
+Variables in control volumes:
+
+
+Variables at control volume boundaries:
+
+
+
+Wall information from each control volume:
+
+
+Mass error information:
+
+
+
+
+
+---------------------------
+Variables for FlowPath: PUMPTUBE
+---------------------------
+
+
+
+
+Variables in control volumes:
+
+
+Variables at control volume boundaries:
+
+
+
+Wall information from each control volume:
+
+
+Mass error information:
+
+
+
+
+
+---------------------------
+Variables for FlowPath: MBSNU - AGZU 2
+---------------------------
+
+
+
+
+Variables in control volumes:
+
+
+Variables at control volume boundaries:
+
+
+
+Wall information from each control volume:
+
+
+Mass error information:
+
+
+
+
+
+---------------------------
+Variables for FlowPath: PUMP TUBE - COPY (2)
+---------------------------
+
+
+
+
+Variables in control volumes:
+
+
+Variables at control volume boundaries:
+
+
+
+Wall information from each control volume:
+
+
+Mass error information:
+
+
+
+
+
+---------------------------
+Variables for FlowPath: PUMP TUBE - COPY
+---------------------------
+
+
+
+
+Variables in control volumes:
+
+
+Variables at control volume boundaries:
+
+
+
+Wall information from each control volume:
+
+
+Mass error information:
+
+
+
+
+
+     CHOKE INFORMATION:
+     ******************
+
+
+     VALVE: VALVE-2, BRANCH: ByPass, PIPE: PIPE-1, SECTION: 3
+     ===================================================================
+
+     CRITICAL FLOWMODEL: FROZEN       
+
+     CHOKE AREA FROM TIME TABLE
+
+     CHOKE AREA    = 0.000e+00    (M2)
+     CHOKE OPENING = 0.00         
+
+     FLOW CONDITION: SUBCRITICAL
+
+     PRESSURE DROP     = 4.821e+05    (PA)
+     CHOKE MASS FLOW   = 0.00         (KG/S)
+     CHOKE PRESSURE    = 1.085e+06    (PA)
+     CHOKE TEMPERATURE = 23.00        (C)
+     CHOKE VELOCITY    = 0.00         (M/S)
+
+     VALVE: VALVE Separator, BRANCH: Separator Tube, PIPE: PIPE-1, SECTION: 3
+     ===================================================================
+
+     CRITICAL FLOWMODEL: FROZEN       
+
+     CHOKE AREA FROM TIME TABLE
+
+     CHOKE AREA    = 1.249e-02    (M2)
+     CHOKE OPENING = 1.00         
+
+     FLOW CONDITION: SUBCRITICAL
+
+     PRESSURE DROP     = 6.601e+02    (PA)
+     CHOKE MASS FLOW   = 10.51        (KG/S)
+     CHOKE PRESSURE    = 6.006e+05    (PA)
+     CHOKE TEMPERATURE = 23.12        (C)
+     CHOKE VELOCITY    = 3.13         (M/S)
+
+     VALVE: VALVE-3, BRANCH: PumpTube, PIPE: PIPE-1, SECTION: 2
+     ===================================================================
+
+     CRITICAL FLOWMODEL: FROZEN       
+
+     CHOKE AREA FROM TIME TABLE
+
+     CHOKE AREA    = 1.249e-02    (M2)
+     CHOKE OPENING = 1.00         
+
+     FLOW CONDITION: SUBCRITICAL
+
+     PRESSURE DROP     = 1.797e+02    (PA)
+     CHOKE MASS FLOW   = 9.84         (KG/S)
+     CHOKE PRESSURE    = 1.086e+06    (PA)
+     CHOKE TEMPERATURE = 22.98        (C)
+     CHOKE VELOCITY    = 0.91         (M/S)
+
+     VALVE: VALVE-3 - Copy, BRANCH: Pump Tube - Copy (2), PIPE: PIPE-1, SECTION: 2
+     ===================================================================
+
+     CRITICAL FLOWMODEL: FROZEN       
+
+     CHOKE AREA FROM TIME TABLE
+
+     CHOKE AREA    = 0.000e+00    (M2)
+     CHOKE OPENING = 0.00         
+
+     FLOW CONDITION: SUBCRITICAL
+
+     PRESSURE DROP     = 8.611e+04    (PA)
+     CHOKE MASS FLOW   = 0.00         (KG/S)
+     CHOKE PRESSURE    = 1.086e+06    (PA)
+     CHOKE TEMPERATURE = 23.00        (C)
+     CHOKE VELOCITY    = 0.00         (M/S)
+
+
+     CHECK VALVE INFORMATION:
+     ************************
+
+
+     CHECK VALVE: CHECK-5
+     =================================
+
+     CHECK VALVE OPENED AT TIME = 0.00 (S)
+
+     CHECK VALVE: CHECK-6
+     =================================
+
+     CHECK VALVE OPENED AT TIME = 0.00 (S)
+
+     CHECK VALVE: CHECK-7
+     =================================
+
+     CHECK VALVE OPENED AT TIME = 0.00 (S)
+
+     CHECK VALVE: CHECK-2
+     =================================
+
+     CHECK VALVE OPENED AT TIME = 0.00 (S)
+
+     CHECK VALVE: CHECK-3
+     =================================
+
+     CHECK VALVE OPENED AT TIME = 0.00 (S)
+
+     CHECK VALVE: CHECK-4
+     =================================
+
+     CHECK VALVE OPENED AT TIME = 0.00 (S)
+
+     CHECK VALVE: CHECK-1
+     =================================
+
+     CHECK VALVE OPENED AT TIME = 0.00 (S)
+
+*****************************************************
+      Results at Simulation Time: 6.91e+04s
+*****************************************************
+
+
+
+Time step information:
+
+--*++*-- Time: 6.912e+04s. Step no: 81468/82388. Current step-size: 8.484e-01s --*++*--
+
+
+---------------------------
+Variables for FlowPath: AGZU 4 - MBSNU
+---------------------------
+
+
+
+
+Variables in control volumes:
+
+
+Variables at control volume boundaries:
+
+
+
+Wall information from each control volume:
+
+
+Mass error information:
+
+
+
+
+
+---------------------------
+Variables for FlowPath: AGZU 60,7 - AGZU 4
+---------------------------
+
+
+
+
+Variables in control volumes:
+
+
+Variables at control volume boundaries:
+
+
+
+Wall information from each control volume:
+
+
+Mass error information:
+
+
+
+
+
+---------------------------
+Variables for FlowPath: AGZU 6 - AGZU 4
+---------------------------
+
+
+
+
+Variables in control volumes:
+
+
+Variables at control volume boundaries:
+
+
+
+Wall information from each control volume:
+
+
+Mass error information:
+
+
+
+
+
+---------------------------
+Variables for FlowPath: MBSNU TUBE
+---------------------------
+
+
+
+
+Variables in control volumes:
+
+
+Variables at control volume boundaries:
+
+
+
+Wall information from each control volume:
+
+
+Mass error information:
+
+
+
+
+
+---------------------------
+Variables for FlowPath: BYPASS
+---------------------------
+
+
+
+
+Variables in control volumes:
+
+
+Variables at control volume boundaries:
+
+
+
+Wall information from each control volume:
+
+
+Mass error information:
+
+
+
+
+
+---------------------------
+Variables for FlowPath: SEPARATOR TUBE
+---------------------------
+
+
+
+
+Variables in control volumes:
+
+
+Variables at control volume boundaries:
+
+
+
+Wall information from each control volume:
+
+
+Mass error information:
+
+
+
+
+
+---------------------------
+Variables for FlowPath: PUMPTUBE
+---------------------------
+
+
+
+
+Variables in control volumes:
+
+
+Variables at control volume boundaries:
+
+
+
+Wall information from each control volume:
+
+
+Mass error information:
+
+
+
+
+
+---------------------------
+Variables for FlowPath: MBSNU - AGZU 2
+---------------------------
+
+
+
+
+Variables in control volumes:
+
+
+Variables at control volume boundaries:
+
+
+
+Wall information from each control volume:
+
+
+Mass error information:
+
+
+
+
+
+---------------------------
+Variables for FlowPath: PUMP TUBE - COPY (2)
+---------------------------
+
+
+
+
+Variables in control volumes:
+
+
+Variables at control volume boundaries:
+
+
+
+Wall information from each control volume:
+
+
+Mass error information:
+
+
+
+
+
+---------------------------
+Variables for FlowPath: PUMP TUBE - COPY
+---------------------------
+
+
+
+
+Variables in control volumes:
+
+
+Variables at control volume boundaries:
+
+
+
+Wall information from each control volume:
+
+
+Mass error information:
+
+
+
+
+
+     CHOKE INFORMATION:
+     ******************
+
+
+     VALVE: VALVE-2, BRANCH: ByPass, PIPE: PIPE-1, SECTION: 3
+     ===================================================================
+
+     CRITICAL FLOWMODEL: FROZEN       
+
+     CHOKE AREA FROM TIME TABLE
+
+     CHOKE AREA    = 0.000e+00    (M2)
+     CHOKE OPENING = 0.00         
+
+     FLOW CONDITION: SUBCRITICAL
+
+     PRESSURE DROP     = 4.829e+05    (PA)
+     CHOKE MASS FLOW   = 0.00         (KG/S)
+     CHOKE PRESSURE    = 1.086e+06    (PA)
+     CHOKE TEMPERATURE = 23.00        (C)
+     CHOKE VELOCITY    = 0.00         (M/S)
+
+     VALVE: VALVE Separator, BRANCH: Separator Tube, PIPE: PIPE-1, SECTION: 3
+     ===================================================================
+
+     CRITICAL FLOWMODEL: FROZEN       
+
+     CHOKE AREA FROM TIME TABLE
+
+     CHOKE AREA    = 1.249e-02    (M2)
+     CHOKE OPENING = 1.00         
+
+     FLOW CONDITION: SUBCRITICAL
+
+     PRESSURE DROP     = 6.281e+02    (PA)
+     CHOKE MASS FLOW   = 10.15        (KG/S)
+     CHOKE PRESSURE    = 6.008e+05    (PA)
+     CHOKE TEMPERATURE = 23.14        (C)
+     CHOKE VELOCITY    = 3.09         (M/S)
+
+     VALVE: VALVE-3, BRANCH: PumpTube, PIPE: PIPE-1, SECTION: 2
+     ===================================================================
+
+     CRITICAL FLOWMODEL: FROZEN       
+
+     CHOKE AREA FROM TIME TABLE
+
+     CHOKE AREA    = 1.249e-02    (M2)
+     CHOKE OPENING = 1.00         
+
+     FLOW CONDITION: SUBCRITICAL
+
+     PRESSURE DROP     = 1.854e+02    (PA)
+     CHOKE MASS FLOW   = -9.99        (KG/S)
+     CHOKE PRESSURE    = 1.094e+06    (PA)
+     CHOKE TEMPERATURE = 22.99        (C)
+     CHOKE VELOCITY    = 0.93         (M/S)
+
+     VALVE: VALVE-3 - Copy, BRANCH: Pump Tube - Copy (2), PIPE: PIPE-1, SECTION: 2
+     ===================================================================
+
+     CRITICAL FLOWMODEL: FROZEN       
+
+     CHOKE AREA FROM TIME TABLE
+
+     CHOKE AREA    = 0.000e+00    (M2)
+     CHOKE OPENING = 0.00         
+
+     FLOW CONDITION: SUBCRITICAL
+
+     PRESSURE DROP     = 9.477e+04    (PA)
+     CHOKE MASS FLOW   = 0.00         (KG/S)
+     CHOKE PRESSURE    = 1.095e+06    (PA)
+     CHOKE TEMPERATURE = 23.01        (C)
+     CHOKE VELOCITY    = 0.00         (M/S)
+
+
+     CHECK VALVE INFORMATION:
+     ************************
+
+
+     CHECK VALVE: CHECK-5
+     =================================
+
+     CHECK VALVE OPENED AT TIME = 0.00 (S)
+
+     CHECK VALVE: CHECK-6
+     =================================
+
+     CHECK VALVE OPENED AT TIME = 0.00 (S)
+
+     CHECK VALVE: CHECK-7
+     =================================
+
+     CHECK VALVE OPENED AT TIME = 0.00 (S)
+
+     CHECK VALVE: CHECK-2
+     =================================
+
+     CHECK VALVE OPENED AT TIME = 0.00 (S)
+
+     CHECK VALVE: CHECK-3
+     =================================
+
+     CHECK VALVE CLOSED AT TIME = 22.20 (S)
+
+     CHECK VALVE: CHECK-4
+     =================================
+
+     CHECK VALVE OPENED AT TIME = 0.00 (S)
+
+     CHECK VALVE: CHECK-1
+     =================================
+
+     CHECK VALVE OPENED AT TIME = 0.00 (S)
+
+*****************************************************
+      Results at Simulation Time: 1.38e+05s
+*****************************************************
+
+
+
+Time step information:
+
+--*++*-- Time: 1.382e+05s. Step no: 162935/163968. Current step-size: 8.484e-01s --*++*--
+
+
+---------------------------
+Variables for FlowPath: AGZU 4 - MBSNU
+---------------------------
+
+
+
+
+Variables in control volumes:
+
+
+Variables at control volume boundaries:
+
+
+
+Wall information from each control volume:
+
+
+Mass error information:
+
+
+
+
+
+---------------------------
+Variables for FlowPath: AGZU 60,7 - AGZU 4
+---------------------------
+
+
+
+
+Variables in control volumes:
+
+
+Variables at control volume boundaries:
+
+
+
+Wall information from each control volume:
+
+
+Mass error information:
+
+
+
+
+
+---------------------------
+Variables for FlowPath: AGZU 6 - AGZU 4
+---------------------------
+
+
+
+
+Variables in control volumes:
+
+
+Variables at control volume boundaries:
+
+
+
+Wall information from each control volume:
+
+
+Mass error information:
+
+
+
+
+
+---------------------------
+Variables for FlowPath: MBSNU TUBE
+---------------------------
+
+
+
+
+Variables in control volumes:
+
+
+Variables at control volume boundaries:
+
+
+
+Wall information from each control volume:
+
+
+Mass error information:
+
+
+
+
+
+---------------------------
+Variables for FlowPath: BYPASS
+---------------------------
+
+
+
+
+Variables in control volumes:
+
+
+Variables at control volume boundaries:
+
+
+
+Wall information from each control volume:
+
+
+Mass error information:
+
+
+
+
+
+---------------------------
+Variables for FlowPath: SEPARATOR TUBE
+---------------------------
+
+
+
+
+Variables in control volumes:
+
+
+Variables at control volume boundaries:
+
+
+
+Wall information from each control volume:
+
+
+Mass error information:
+
+
+
+
+
+---------------------------
+Variables for FlowPath: PUMPTUBE
+---------------------------
+
+
+
+
+Variables in control volumes:
+
+
+Variables at control volume boundaries:
+
+
+
+Wall information from each control volume:
+
+
+Mass error information:
+
+
+
+
+
+---------------------------
+Variables for FlowPath: MBSNU - AGZU 2
+---------------------------
+
+
+
+
+Variables in control volumes:
+
+
+Variables at control volume boundaries:
+
+
+
+Wall information from each control volume:
+
+
+Mass error information:
+
+
+
+
+
+---------------------------
+Variables for FlowPath: PUMP TUBE - COPY (2)
+---------------------------
+
+
+
+
+Variables in control volumes:
+
+
+Variables at control volume boundaries:
+
+
+
+Wall information from each control volume:
+
+
+Mass error information:
+
+
+
+
+
+---------------------------
+Variables for FlowPath: PUMP TUBE - COPY
+---------------------------
+
+
+
+
+Variables in control volumes:
+
+
+Variables at control volume boundaries:
+
+
+
+Wall information from each control volume:
+
+
+Mass error information:
+
+
+
+
+
+     CHOKE INFORMATION:
+     ******************
+
+
+     VALVE: VALVE-2, BRANCH: ByPass, PIPE: PIPE-1, SECTION: 3
+     ===================================================================
+
+     CRITICAL FLOWMODEL: FROZEN       
+
+     CHOKE AREA FROM TIME TABLE
+
+     CHOKE AREA    = 0.000e+00    (M2)
+     CHOKE OPENING = 0.00         
+
+     FLOW CONDITION: SUBCRITICAL
+
+     PRESSURE DROP     = 4.829e+05    (PA)
+     CHOKE MASS FLOW   = 0.00         (KG/S)
+     CHOKE PRESSURE    = 1.086e+06    (PA)
+     CHOKE TEMPERATURE = 23.00        (C)
+     CHOKE VELOCITY    = 0.00         (M/S)
+
+     VALVE: VALVE Separator, BRANCH: Separator Tube, PIPE: PIPE-1, SECTION: 3
+     ===================================================================
+
+     CRITICAL FLOWMODEL: FROZEN       
+
+     CHOKE AREA FROM TIME TABLE
+
+     CHOKE AREA    = 1.249e-02    (M2)
+     CHOKE OPENING = 1.00         
+
+     FLOW CONDITION: SUBCRITICAL
+
+     PRESSURE DROP     = 6.282e+02    (PA)
+     CHOKE MASS FLOW   = 10.15        (KG/S)
+     CHOKE PRESSURE    = 6.008e+05    (PA)
+     CHOKE TEMPERATURE = 23.14        (C)
+     CHOKE VELOCITY    = 3.09         (M/S)
+
+     VALVE: VALVE-3, BRANCH: PumpTube, PIPE: PIPE-1, SECTION: 2
+     ===================================================================
+
+     CRITICAL FLOWMODEL: FROZEN       
+
+     CHOKE AREA FROM TIME TABLE
+
+     CHOKE AREA    = 1.249e-02    (M2)
+     CHOKE OPENING = 1.00         
+
+     FLOW CONDITION: SUBCRITICAL
+
+     PRESSURE DROP     = 1.854e+02    (PA)
+     CHOKE MASS FLOW   = -9.99        (KG/S)
+     CHOKE PRESSURE    = 1.094e+06    (PA)
+     CHOKE TEMPERATURE = 22.99        (C)
+     CHOKE VELOCITY    = 0.93         (M/S)
+
+     VALVE: VALVE-3 - Copy, BRANCH: Pump Tube - Copy (2), PIPE: PIPE-1, SECTION: 2
+     ===================================================================
+
+     CRITICAL FLOWMODEL: FROZEN       
+
+     CHOKE AREA FROM TIME TABLE
+
+     CHOKE AREA    = 0.000e+00    (M2)
+     CHOKE OPENING = 0.00         
+
+     FLOW CONDITION: SUBCRITICAL
+
+     PRESSURE DROP     = 9.476e+04    (PA)
+     CHOKE MASS FLOW   = 0.00         (KG/S)
+     CHOKE PRESSURE    = 1.095e+06    (PA)
+     CHOKE TEMPERATURE = 23.01        (C)
+     CHOKE VELOCITY    = 0.00         (M/S)
+
+
+     CHECK VALVE INFORMATION:
+     ************************
+
+
+     CHECK VALVE: CHECK-5
+     =================================
+
+     CHECK VALVE OPENED AT TIME = 0.00 (S)
+
+     CHECK VALVE: CHECK-6
+     =================================
+
+     CHECK VALVE OPENED AT TIME = 0.00 (S)
+
+     CHECK VALVE: CHECK-7
+     =================================
+
+     CHECK VALVE OPENED AT TIME = 0.00 (S)
+
+     CHECK VALVE: CHECK-2
+     =================================
+
+     CHECK VALVE OPENED AT TIME = 0.00 (S)
+
+     CHECK VALVE: CHECK-3
+     =================================
+
+     CHECK VALVE CLOSED AT TIME = 22.20 (S)
+
+     CHECK VALVE: CHECK-4
+     =================================
+
+     CHECK VALVE OPENED AT TIME = 0.00 (S)
+
+     CHECK VALVE: CHECK-1
+     =================================
+
+     CHECK VALVE OPENED AT TIME = 0.00 (S)
+
+*****************************************************
+      Results at Simulation Time: 2.07e+05s
+*****************************************************
+
+
+
+Time step information:
+
+--*++*-- Time: 2.074e+05s. Step no: 249968/250885. Current step-size: 7.318e-01s --*++*--
+
+
+---------------------------
+Variables for FlowPath: AGZU 4 - MBSNU
+---------------------------
+
+
+
+
+Variables in control volumes:
+
+
+Variables at control volume boundaries:
+
+
+
+Wall information from each control volume:
+
+
+Mass error information:
+
+
+
+
+
+---------------------------
+Variables for FlowPath: AGZU 60,7 - AGZU 4
+---------------------------
+
+
+
+
+Variables in control volumes:
+
+
+Variables at control volume boundaries:
+
+
+
+Wall information from each control volume:
+
+
+Mass error information:
+
+
+
+
+
+---------------------------
+Variables for FlowPath: AGZU 6 - AGZU 4
+---------------------------
+
+
+
+
+Variables in control volumes:
+
+
+Variables at control volume boundaries:
+
+
+
+Wall information from each control volume:
+
+
+Mass error information:
+
+
+
+
+
+---------------------------
+Variables for FlowPath: MBSNU TUBE
+---------------------------
+
+
+
+
+Variables in control volumes:
+
+
+Variables at control volume boundaries:
+
+
+
+Wall information from each control volume:
+
+
+Mass error information:
+
+
+
+
+
+---------------------------
+Variables for FlowPath: BYPASS
+---------------------------
+
+
+
+
+Variables in control volumes:
+
+
+Variables at control volume boundaries:
+
+
+
+Wall information from each control volume:
+
+
+Mass error information:
+
+
+
+
+
+---------------------------
+Variables for FlowPath: SEPARATOR TUBE
+---------------------------
+
+
+
+
+Variables in control volumes:
+
+
+Variables at control volume boundaries:
+
+
+
+Wall information from each control volume:
+
+
+Mass error information:
+
+
+
+
+
+---------------------------
+Variables for FlowPath: PUMPTUBE
+---------------------------
+
+
+
+
+Variables in control volumes:
+
+
+Variables at control volume boundaries:
+
+
+
+Wall information from each control volume:
+
+
+Mass error information:
+
+
+
+
+
+---------------------------
+Variables for FlowPath: MBSNU - AGZU 2
+---------------------------
+
+
+
+
+Variables in control volumes:
+
+
+Variables at control volume boundaries:
+
+
+
+Wall information from each control volume:
+
+
+Mass error information:
+
+
+
+
+
+---------------------------
+Variables for FlowPath: PUMP TUBE - COPY (2)
+---------------------------
+
+
+
+
+Variables in control volumes:
+
+
+Variables at control volume boundaries:
+
+
+
+Wall information from each control volume:
+
+
+Mass error information:
+
+
+
+
+
+---------------------------
+Variables for FlowPath: PUMP TUBE - COPY
+---------------------------
+
+
+
+
+Variables in control volumes:
+
+
+Variables at control volume boundaries:
+
+
+
+Wall information from each control volume:
+
+
+Mass error information:
+
+
+
+
+
+     CHOKE INFORMATION:
+     ******************
+
+
+     VALVE: VALVE-2, BRANCH: ByPass, PIPE: PIPE-1, SECTION: 3
+     ===================================================================
+
+     CRITICAL FLOWMODEL: FROZEN       
+
+     CHOKE AREA FROM TIME TABLE
+
+     CHOKE AREA    = 1.249e-02    (M2)
+     CHOKE OPENING = 1.00         
+
+     FLOW CONDITION: SUBCRITICAL
+
+     PRESSURE DROP     = 4.319e+02    (PA)
+     CHOKE MASS FLOW   = 10.15        (KG/S)
+     CHOKE PRESSURE    = 1.202e+06    (PA)
+     CHOKE TEMPERATURE = 23.20        (C)
+     CHOKE VELOCITY    = 2.13         (M/S)
+
+     VALVE: VALVE Separator, BRANCH: Separator Tube, PIPE: PIPE-1, SECTION: 3
+     ===================================================================
+
+     CRITICAL FLOWMODEL: FROZEN       
+
+     CHOKE AREA FROM TIME TABLE
+
+     CHOKE AREA    = 0.000e+00    (M2)
+     CHOKE OPENING = 0.00         
+
+     FLOW CONDITION: SUBCRITICAL
+
+     PRESSURE DROP     = 7.548e+05    (PA)
+     CHOKE MASS FLOW   = 0.00         (KG/S)
+     CHOKE PRESSURE    = 1.355e+06    (PA)
+     CHOKE TEMPERATURE = 23.95        (C)
+     CHOKE VELOCITY    = 0.00         (M/S)
+
+     VALVE: VALVE-3, BRANCH: PumpTube, PIPE: PIPE-1, SECTION: 2
+     ===================================================================
+
+     CRITICAL FLOWMODEL: FROZEN       
+
+     CHOKE AREA FROM TIME TABLE
+
+     CHOKE AREA    = 1.249e-02    (M2)
+     CHOKE OPENING = 1.00         
+
+     FLOW CONDITION: SUBCRITICAL
+
+     PRESSURE DROP     = 1.909e-08    (PA)
+     CHOKE MASS FLOW   = 0.00         (KG/S)
+     CHOKE PRESSURE    = 1.201e+06    (PA)
+     CHOKE TEMPERATURE = 23.41        (C)
+     CHOKE VELOCITY    = 0.00         (M/S)
+
+     VALVE: VALVE-3 - Copy, BRANCH: Pump Tube - Copy (2), PIPE: PIPE-1, SECTION: 2
+     ===================================================================
+
+     CRITICAL FLOWMODEL: FROZEN       
+
+     CHOKE AREA FROM TIME TABLE
+
+     CHOKE AREA    = 0.000e+00    (M2)
+     CHOKE OPENING = 0.00         
+
+     FLOW CONDITION: SUBCRITICAL
+
+     PRESSURE DROP     = 2.012e+05    (PA)
+     CHOKE MASS FLOW   = 0.00         (KG/S)
+     CHOKE PRESSURE    = 1.201e+06    (PA)
+     CHOKE TEMPERATURE = 23.21        (C)
+     CHOKE VELOCITY    = 0.00         (M/S)
+
+
+     CHECK VALVE INFORMATION:
+     ************************
+
+
+     CHECK VALVE: CHECK-5
+     =================================
+
+     CHECK VALVE OPENED AT TIME = 174764.88 (S)
+
+     CHECK VALVE: CHECK-6
+     =================================
+
+     CHECK VALVE OPENED AT TIME = 173145.55 (S)
+
+     CHECK VALVE: CHECK-7
+     =================================
+
+     CHECK VALVE OPENED AT TIME = 174763.25 (S)
+
+     CHECK VALVE: CHECK-2
+     =================================
+
+     CHECK VALVE OPENED AT TIME = 173111.41 (S)
+
+     CHECK VALVE: CHECK-3
+     =================================
+
+     CHECK VALVE OPENED AT TIME = 173203.67 (S)
+
+     CHECK VALVE: CHECK-4
+     =================================
+
+     CHECK VALVE CLOSED AT TIME = 174809.83 (S)
+
+     CHECK VALVE: CHECK-1
+     =================================
+
+     CHECK VALVE OPENED AT TIME = 172917.07 (S)
+
+*****************************************************
+      Results at Simulation Time: 2.76e+05s
+*****************************************************
+
+
+
+Time step information:
+
+--*++*-- Time: 2.765e+05s. Step no: 344415/344987. Current step-size: 7.318e-01s --*++*--
+
+
+---------------------------
+Variables for FlowPath: AGZU 4 - MBSNU
+---------------------------
+
+
+
+
+Variables in control volumes:
+
+
+Variables at control volume boundaries:
+
+
+
+Wall information from each control volume:
+
+
+Mass error information:
+
+
+
+
+
+---------------------------
+Variables for FlowPath: AGZU 60,7 - AGZU 4
+---------------------------
+
+
+
+
+Variables in control volumes:
+
+
+Variables at control volume boundaries:
+
+
+
+Wall information from each control volume:
+
+
+Mass error information:
+
+
+
+
+
+---------------------------
+Variables for FlowPath: AGZU 6 - AGZU 4
+---------------------------
+
+
+
+
+Variables in control volumes:
+
+
+Variables at control volume boundaries:
+
+
+
+Wall information from each control volume:
+
+
+Mass error information:
+
+
+
+
+
+---------------------------
+Variables for FlowPath: MBSNU TUBE
+---------------------------
+
+
+
+
+Variables in control volumes:
+
+
+Variables at control volume boundaries:
+
+
+
+Wall information from each control volume:
+
+
+Mass error information:
+
+
+
+
+
+---------------------------
+Variables for FlowPath: BYPASS
+---------------------------
+
+
+
+
+Variables in control volumes:
+
+
+Variables at control volume boundaries:
+
+
+
+Wall information from each control volume:
+
+
+Mass error information:
+
+
+
+
+
+---------------------------
+Variables for FlowPath: SEPARATOR TUBE
+---------------------------
+
+
+
+
+Variables in control volumes:
+
+
+Variables at control volume boundaries:
+
+
+
+Wall information from each control volume:
+
+
+Mass error information:
+
+
+
+
+
+---------------------------
+Variables for FlowPath: PUMPTUBE
+---------------------------
+
+
+
+
+Variables in control volumes:
+
+
+Variables at control volume boundaries:
+
+
+
+Wall information from each control volume:
+
+
+Mass error information:
+
+
+
+
+
+---------------------------
+Variables for FlowPath: MBSNU - AGZU 2
+---------------------------
+
+
+
+
+Variables in control volumes:
+
+
+Variables at control volume boundaries:
+
+
+
+Wall information from each control volume:
+
+
+Mass error information:
+
+
+
+
+
+---------------------------
+Variables for FlowPath: PUMP TUBE - COPY (2)
+---------------------------
+
+
+
+
+Variables in control volumes:
+
+
+Variables at control volume boundaries:
+
+
+
+Wall information from each control volume:
+
+
+Mass error information:
+
+
+
+
+
+---------------------------
+Variables for FlowPath: PUMP TUBE - COPY
+---------------------------
+
+
+
+
+Variables in control volumes:
+
+
+Variables at control volume boundaries:
+
+
+
+Wall information from each control volume:
+
+
+Mass error information:
+
+
+
+
+
+     CHOKE INFORMATION:
+     ******************
+
+
+     VALVE: VALVE-2, BRANCH: ByPass, PIPE: PIPE-1, SECTION: 3
+     ===================================================================
+
+     CRITICAL FLOWMODEL: FROZEN       
+
+     CHOKE AREA FROM TIME TABLE
+
+     CHOKE AREA    = 1.249e-02    (M2)
+     CHOKE OPENING = 1.00         
+
+     FLOW CONDITION: SUBCRITICAL
+
+     PRESSURE DROP     = 4.319e+02    (PA)
+     CHOKE MASS FLOW   = 10.15        (KG/S)
+     CHOKE PRESSURE    = 1.202e+06    (PA)
+     CHOKE TEMPERATURE = 23.19        (C)
+     CHOKE VELOCITY    = 2.13         (M/S)
+
+     VALVE: VALVE Separator, BRANCH: Separator Tube, PIPE: PIPE-1, SECTION: 3
+     ===================================================================
+
+     CRITICAL FLOWMODEL: FROZEN       
+
+     CHOKE AREA FROM TIME TABLE
+
+     CHOKE AREA    = 0.000e+00    (M2)
+     CHOKE OPENING = 0.00         
+
+     FLOW CONDITION: SUBCRITICAL
+
+     PRESSURE DROP     = 7.552e+05    (PA)
+     CHOKE MASS FLOW   = 0.00         (KG/S)
+     CHOKE PRESSURE    = 1.355e+06    (PA)
+     CHOKE TEMPERATURE = 23.95        (C)
+     CHOKE VELOCITY    = 0.00         (M/S)
+
+     VALVE: VALVE-3, BRANCH: PumpTube, PIPE: PIPE-1, SECTION: 2
+     ===================================================================
+
+     CRITICAL FLOWMODEL: FROZEN       
+
+     CHOKE AREA FROM TIME TABLE
+
+     CHOKE AREA    = 1.249e-02    (M2)
+     CHOKE OPENING = 1.00         
+
+     FLOW CONDITION: SUBCRITICAL
+
+     PRESSURE DROP     = 5.914e-08    (PA)
+     CHOKE MASS FLOW   = -0.00        (KG/S)
+     CHOKE PRESSURE    = 1.201e+06    (PA)
+     CHOKE TEMPERATURE = 23.43        (C)
+     CHOKE VELOCITY    = 0.00         (M/S)
+
+     VALVE: VALVE-3 - Copy, BRANCH: Pump Tube - Copy (2), PIPE: PIPE-1, SECTION: 2
+     ===================================================================
+
+     CRITICAL FLOWMODEL: FROZEN       
+
+     CHOKE AREA FROM TIME TABLE
+
+     CHOKE AREA    = 0.000e+00    (M2)
+     CHOKE OPENING = 0.00         
+
+     FLOW CONDITION: SUBCRITICAL
+
+     PRESSURE DROP     = 2.012e+05    (PA)
+     CHOKE MASS FLOW   = 0.00         (KG/S)
+     CHOKE PRESSURE    = 1.201e+06    (PA)
+     CHOKE TEMPERATURE = 23.21        (C)
+     CHOKE VELOCITY    = 0.00         (M/S)
+
+
+     CHECK VALVE INFORMATION:
+     ************************
+
+
+     CHECK VALVE: CHECK-5
+     =================================
+
+     CHECK VALVE OPENED AT TIME = 174764.88 (S)
+
+     CHECK VALVE: CHECK-6
+     =================================
+
+     CHECK VALVE OPENED AT TIME = 173145.55 (S)
+
+     CHECK VALVE: CHECK-7
+     =================================
+
+     CHECK VALVE OPENED AT TIME = 174763.25 (S)
+
+     CHECK VALVE: CHECK-2
+     =================================
+
+     CHECK VALVE OPENED AT TIME = 173111.41 (S)
+
+     CHECK VALVE: CHECK-3
+     =================================
+
+     CHECK VALVE OPENED AT TIME = 173203.67 (S)
+
+     CHECK VALVE: CHECK-4
+     =================================
+
+     CHECK VALVE CLOSED AT TIME = 174809.83 (S)
+
+     CHECK VALVE: CHECK-1
+     =================================
+
+     CHECK VALVE OPENED AT TIME = 172917.07 (S)
+
+*****************************************************
+      Results at Simulation Time: 3.46e+05s
+*****************************************************
+
+
+
+Time step information:
+
+--*++*-- Time: 3.456e+05s. Step no: 438862/438862. Current step-size: 7.318e-01s --*++*--
+
+
+---------------------------
+Variables for FlowPath: AGZU 4 - MBSNU
+---------------------------
+
+
+
+
+Variables in control volumes:
+
+
+Variables at control volume boundaries:
+
+
+
+Wall information from each control volume:
+
+
+Mass error information:
+
+
+
+
+
+---------------------------
+Variables for FlowPath: AGZU 60,7 - AGZU 4
+---------------------------
+
+
+
+
+Variables in control volumes:
+
+
+Variables at control volume boundaries:
+
+
+
+Wall information from each control volume:
+
+
+Mass error information:
+
+
+
+
+
+---------------------------
+Variables for FlowPath: AGZU 6 - AGZU 4
+---------------------------
+
+
+
+
+Variables in control volumes:
+
+
+Variables at control volume boundaries:
+
+
+
+Wall information from each control volume:
+
+
+Mass error information:
+
+
+
+
+
+---------------------------
+Variables for FlowPath: MBSNU TUBE
+---------------------------
+
+
+
+
+Variables in control volumes:
+
+
+Variables at control volume boundaries:
+
+
+
+Wall information from each control volume:
+
+
+Mass error information:
+
+
+
+
+
+---------------------------
+Variables for FlowPath: BYPASS
+---------------------------
+
+
+
+
+Variables in control volumes:
+
+
+Variables at control volume boundaries:
+
+
+
+Wall information from each control volume:
+
+
+Mass error information:
+
+
+
+
+
+---------------------------
+Variables for FlowPath: SEPARATOR TUBE
+---------------------------
+
+
+
+
+Variables in control volumes:
+
+
+Variables at control volume boundaries:
+
+
+
+Wall information from each control volume:
+
+
+Mass error information:
+
+
+
+
+
+---------------------------
+Variables for FlowPath: PUMPTUBE
+---------------------------
+
+
+
+
+Variables in control volumes:
+
+
+Variables at control volume boundaries:
+
+
+
+Wall information from each control volume:
+
+
+Mass error information:
+
+
+
+
+
+---------------------------
+Variables for FlowPath: MBSNU - AGZU 2
+---------------------------
+
+
+
+
+Variables in control volumes:
+
+
+Variables at control volume boundaries:
+
+
+
+Wall information from each control volume:
+
+
+Mass error information:
+
+
+
+
+
+---------------------------
+Variables for FlowPath: PUMP TUBE - COPY (2)
+---------------------------
+
+
+
+
+Variables in control volumes:
+
+
+Variables at control volume boundaries:
+
+
+
+Wall information from each control volume:
+
+
+Mass error information:
+
+
+
+
+
+---------------------------
+Variables for FlowPath: PUMP TUBE - COPY
+---------------------------
+
+
+
+
+Variables in control volumes:
+
+
+Variables at control volume boundaries:
+
+
+
+Wall information from each control volume:
+
+
+Mass error information:
+
+
+
+
+
+     CHOKE INFORMATION:
+     ******************
+
+
+     VALVE: VALVE-2, BRANCH: ByPass, PIPE: PIPE-1, SECTION: 3
+     ===================================================================
+
+     CRITICAL FLOWMODEL: FROZEN       
+
+     CHOKE AREA FROM TIME TABLE
+
+     CHOKE AREA    = 1.249e-02    (M2)
+     CHOKE OPENING = 1.00         
+
+     FLOW CONDITION: SUBCRITICAL
+
+     PRESSURE DROP     = 4.319e+02    (PA)
+     CHOKE MASS FLOW   = 10.15        (KG/S)
+     CHOKE PRESSURE    = 1.202e+06    (PA)
+     CHOKE TEMPERATURE = 23.19        (C)
+     CHOKE VELOCITY    = 2.13         (M/S)
+
+     VALVE: VALVE Separator, BRANCH: Separator Tube, PIPE: PIPE-1, SECTION: 3
+     ===================================================================
+
+     CRITICAL FLOWMODEL: FROZEN       
+
+     CHOKE AREA FROM TIME TABLE
+
+     CHOKE AREA    = 0.000e+00    (M2)
+     CHOKE OPENING = 0.00         
+
+     FLOW CONDITION: SUBCRITICAL
+
+     PRESSURE DROP     = 7.553e+05    (PA)
+     CHOKE MASS FLOW   = 0.00         (KG/S)
+     CHOKE PRESSURE    = 1.355e+06    (PA)
+     CHOKE TEMPERATURE = 23.95        (C)
+     CHOKE VELOCITY    = 0.00         (M/S)
+
+     VALVE: VALVE-3, BRANCH: PumpTube, PIPE: PIPE-1, SECTION: 2
+     ===================================================================
+
+     CRITICAL FLOWMODEL: FROZEN       
+
+     CHOKE AREA FROM TIME TABLE
+
+     CHOKE AREA    = 1.249e-02    (M2)
+     CHOKE OPENING = 1.00         
+
+     FLOW CONDITION: SUBCRITICAL
+
+     PRESSURE DROP     = 2.328e-10    (PA)
+     CHOKE MASS FLOW   = 0.00         (KG/S)
+     CHOKE PRESSURE    = 1.201e+06    (PA)
+     CHOKE TEMPERATURE = 23.41        (C)
+     CHOKE VELOCITY    = 0.00         (M/S)
+
+     VALVE: VALVE-3 - Copy, BRANCH: Pump Tube - Copy (2), PIPE: PIPE-1, SECTION: 2
+     ===================================================================
+
+     CRITICAL FLOWMODEL: FROZEN       
+
+     CHOKE AREA FROM TIME TABLE
+
+     CHOKE AREA    = 0.000e+00    (M2)
+     CHOKE OPENING = 0.00         
+
+     FLOW CONDITION: SUBCRITICAL
+
+     PRESSURE DROP     = 2.012e+05    (PA)
+     CHOKE MASS FLOW   = 0.00         (KG/S)
+     CHOKE PRESSURE    = 1.201e+06    (PA)
+     CHOKE TEMPERATURE = 23.21        (C)
+     CHOKE VELOCITY    = 0.00         (M/S)
+
+
+     CHECK VALVE INFORMATION:
+     ************************
+
+
+     CHECK VALVE: CHECK-5
+     =================================
+
+     CHECK VALVE OPENED AT TIME = 174764.88 (S)
+
+     CHECK VALVE: CHECK-6
+     =================================
+
+     CHECK VALVE OPENED AT TIME = 173145.55 (S)
+
+     CHECK VALVE: CHECK-7
+     =================================
+
+     CHECK VALVE OPENED AT TIME = 174763.25 (S)
+
+     CHECK VALVE: CHECK-2
+     =================================
+
+     CHECK VALVE OPENED AT TIME = 173111.41 (S)
+
+     CHECK VALVE: CHECK-3
+     =================================
+
+     CHECK VALVE OPENED AT TIME = 173203.67 (S)
+
+     CHECK VALVE: CHECK-4
+     =================================
+
+     CHECK VALVE CLOSED AT TIME = 174809.83 (S)
+
+     CHECK VALVE: CHECK-1
+     =================================
+
+     CHECK VALVE OPENED AT TIME = 172917.07 (S)
+
+
+     ****************  NORMAL STOP IN EXECUTION  ****************
+
+
+
+
+  TIME STEP INFORMATION
+  *********************
+
+  NUMBER OF TIME STEPS:  438862
+  RUN TIME STEP AGAIN:   97
+  AVERAGE TIME STEP:     0.7875
+  MAXIMUM TIME STEP:     2.4465 s (Applied last: 173299.3248) [Not limited]
+  MINIMUM TIME STEP:     0.1518 s (Applied last: 172801.7863) [Not limited]
+  TOTAL SIMULATED TIME: 345600.6077 s
+
+
+  TIMING INFORMATION
+  *********************
+  (Note: this might be affected by total system load)
+
+  TOTAL EXECUTION TIME:   837.6557 s
+  TOTAL CPU USAGE:        49 % (of max 50 %)
+  SIMULATION TIME:        774.3857 s
+  INITIALIZATION TIME:    63.2436 s
+  SS PRE-PROCESSOR TIME:  62.2118 s
+

@@ -1,0 +1,315 @@
+{
+  "ok": true,
+  "schema_version": "1.0",
+  "adapter_mode": "real",
+  "adapter_version": "olga-adapter/0.1.0",
+  "trace_id": "bf9afc0e7d544f7f80785c4e09515954",
+  "run": {
+    "case_id": "mbsnu_bypass_96h",
+    "plan_id": "plan_53a7105631dc49999599754e4af5a8b4",
+    "run_id": "run_df12d4b195694436a5a40b208ccb9dba",
+    "trace_id": "bf9afc0e7d544f7f80785c4e09515954",
+    "model_fingerprint": "sha256:d445bb587e338ce8ada60b3d850b68d7ea8aa41005b4d0eb92c9f5fdad586af6",
+    "software_version": "OLGA 2021.2.0.32322",
+    "adapter_version": "olga-adapter/0.1.0",
+    "adapter_mode": "real",
+    "execution_status": "SUCCEEDED",
+    "created_at": "2026-11-29T17:51:06Z",
+    "finished_at": "2026-11-29T18:05:09.332Z",
+    "artifact_ids": [
+      "run_df12d4b195694436a5a40b208ccb9dba:out",
+      "run_df12d4b195694436a5a40b208ccb9dba:trend",
+      "run_df12d4b195694436a5a40b208ccb9dba:profile"
+    ]
+  },
+  "run_id": "run_df12d4b195694436a5a40b208ccb9dba",
+  "statuses": {
+    "execution": "SUCCEEDED",
+    "results_read": "OK",
+    "engineering_assessment": "NOT_ASSESSED"
+  },
+  "outputs_check": {
+    "out_exists": true,
+    "trend_exists": true,
+    "normal_stop": true,
+    "trend_last_time_s": 345600.6,
+    "trend_complete": true,
+    "outputs_fresh": true,
+    "out_mtime_age_s": 1.0
+  },
+  "artifacts": [
+    {
+      "artifact_id": "run_df12d4b195694436a5a40b208ccb9dba:out",
+      "kind": "out",
+      "path": "C:\\Users\\Grigory Meleshko\\Desktop\\olga-agent2\\olga-agent2\\well-agent\\runs\\run_df12d4b195694436a5a40b208ccb9dba\\model\\case1_obhod.out",
+      "sha256": "fac430134bd66a0b37273bd8fe90e9b79ee491c9197f1bb71b306af9da937c5f",
+      "size_bytes": 39942
+    },
+    {
+      "artifact_id": "run_df12d4b195694436a5a40b208ccb9dba:trend",
+      "kind": "trend",
+      "path": "C:\\Users\\Grigory Meleshko\\Desktop\\olga-agent2\\olga-agent2\\well-agent\\runs\\run_df12d4b195694436a5a40b208ccb9dba\\model\\case1_obhod.tpl",
+      "sha256": "088d4fde0b93a5df022808f720dca668a06f04b56822c998ae3fd6f724d3fead",
+      "size_bytes": 36748664
+    },
+    {
+      "artifact_id": "run_df12d4b195694436a5a40b208ccb9dba:profile",
+      "kind": "profile",
+      "path": "C:\\Users\\Grigory Meleshko\\Desktop\\olga-agent2\\olga-agent2\\well-agent\\runs\\run_df12d4b195694436a5a40b208ccb9dba\\model\\case1_obhod.ppl",
+      "sha256": "4be239085335b117826d46106c454fdf7f123dce3691cf59a31422afbeedd671",
+      "size_bytes": 33771
+    },
+    {
+      "kind": "numeric_export",
+      "path": "C:\\Users\\Grigory Meleshko\\Desktop\\olga-agent2\\olga-agent2\\well-agent\\runs\\run_df12d4b195694436a5a40b208ccb9dba\\model\\analysis\\series.csv"
+    },
+    {
+      "kind": "channel_map",
+      "path": "C:\\Users\\Grigory Meleshko\\Desktop\\olga-agent2\\olga-agent2\\well-agent\\runs\\run_df12d4b195694436a5a40b208ccb9dba\\model\\analysis\\channels.csv"
+    },
+    {
+      "kind": "plot",
+      "path": "C:\\Users\\Grigory Meleshko\\Desktop\\olga-agent2\\olga-agent2\\well-agent\\runs\\run_df12d4b195694436a5a40b208ccb9dba\\model\\analysis\\overview.png"
+    },
+    {
+      "kind": "plot",
+      "path": "C:\\Users\\Grigory Meleshko\\Desktop\\olga-agent2\\olga-agent2\\well-agent\\runs\\run_df12d4b195694436a5a40b208ccb9dba\\model\\analysis\\transition.png"
+    },
+    {
+      "kind": "volume_table",
+      "path": "C:\\Users\\Grigory Meleshko\\Desktop\\olga-agent2\\olga-agent2\\well-agent\\runs\\run_df12d4b195694436a5a40b208ccb9dba\\model\\analysis\\volumes.csv"
+    },
+    {
+      "kind": "manual_comparison",
+      "path": "C:\\Users\\Grigory Meleshko\\Desktop\\olga-agent2\\olga-agent2\\well-agent\\runs\\run_df12d4b195694436a5a40b208ccb9dba\\model\\analysis\\comparison.csv"
+    },
+    {
+      "kind": "excel_workbook",
+      "path": "C:\\Users\\Grigory Meleshko\\Desktop\\olga-agent2\\olga-agent2\\well-agent\\runs\\run_df12d4b195694436a5a40b208ccb9dba\\model\\analysis\\results.xlsx"
+    },
+    {
+      "kind": "summary",
+      "path": "C:\\Users\\Grigory Meleshko\\Desktop\\olga-agent2\\olga-agent2\\well-agent\\runs\\run_df12d4b195694436a5a40b208ccb9dba\\model\\analysis\\summary.json"
+    }
+  ],
+  "metrics": [
+    {
+      "name": "initial",
+      "location_id": "GT__BOUNDARY__SEPARATOR_TUBE__PIPE_1__NR2",
+      "value": 10.50754,
+      "unit": "KG/S",
+      "source": "C:\\Users\\Grigory Meleshko\\Desktop\\olga-agent2\\olga-agent2\\well-agent\\runs\\run_df12d4b195694436a5a40b208ccb9dba\\model\\case1_obhod.tpl"
+    },
+    {
+      "name": "final",
+      "location_id": "GT__BOUNDARY__SEPARATOR_TUBE__PIPE_1__NR2",
+      "value": 0.0,
+      "unit": "KG/S",
+      "source": "C:\\Users\\Grigory Meleshko\\Desktop\\olga-agent2\\olga-agent2\\well-agent\\runs\\run_df12d4b195694436a5a40b208ccb9dba\\model\\case1_obhod.tpl"
+    },
+    {
+      "name": "min",
+      "location_id": "GT__BOUNDARY__SEPARATOR_TUBE__PIPE_1__NR2",
+      "value": -0.2505815,
+      "unit": "KG/S",
+      "source": "C:\\Users\\Grigory Meleshko\\Desktop\\olga-agent2\\olga-agent2\\well-agent\\runs\\run_df12d4b195694436a5a40b208ccb9dba\\model\\case1_obhod.tpl"
+    },
+    {
+      "name": "max",
+      "location_id": "GT__BOUNDARY__SEPARATOR_TUBE__PIPE_1__NR2",
+      "value": 10.72728,
+      "unit": "KG/S",
+      "source": "C:\\Users\\Grigory Meleshko\\Desktop\\olga-agent2\\olga-agent2\\well-agent\\runs\\run_df12d4b195694436a5a40b208ccb9dba\\model\\case1_obhod.tpl"
+    },
+    {
+      "name": "initial",
+      "location_id": "GT__BOUNDARY__BYPASS__PIPE_1__NR2",
+      "value": -0.3608944,
+      "unit": "KG/S",
+      "source": "C:\\Users\\Grigory Meleshko\\Desktop\\olga-agent2\\olga-agent2\\well-agent\\runs\\run_df12d4b195694436a5a40b208ccb9dba\\model\\case1_obhod.tpl"
+    },
+    {
+      "name": "final",
+      "location_id": "GT__BOUNDARY__BYPASS__PIPE_1__NR2",
+      "value": 10.14667,
+      "unit": "KG/S",
+      "source": "C:\\Users\\Grigory Meleshko\\Desktop\\olga-agent2\\olga-agent2\\well-agent\\runs\\run_df12d4b195694436a5a40b208ccb9dba\\model\\case1_obhod.tpl"
+    },
+    {
+      "name": "min",
+      "location_id": "GT__BOUNDARY__BYPASS__PIPE_1__NR2",
+      "value": -1.60773,
+      "unit": "KG/S",
+      "source": "C:\\Users\\Grigory Meleshko\\Desktop\\olga-agent2\\olga-agent2\\well-agent\\runs\\run_df12d4b195694436a5a40b208ccb9dba\\model\\case1_obhod.tpl"
+    },
+    {
+      "name": "max",
+      "location_id": "GT__BOUNDARY__BYPASS__PIPE_1__NR2",
+      "value": 15.92905,
+      "unit": "KG/S",
+      "source": "C:\\Users\\Grigory Meleshko\\Desktop\\olga-agent2\\olga-agent2\\well-agent\\runs\\run_df12d4b195694436a5a40b208ccb9dba\\model\\case1_obhod.tpl"
+    },
+    {
+      "name": "initial",
+      "location_id": "GT__BOUNDARY__MBSNU_AGZU_2__PIPE_1__NR2",
+      "value": 9.474685,
+      "unit": "KG/S",
+      "source": "C:\\Users\\Grigory Meleshko\\Desktop\\olga-agent2\\olga-agent2\\well-agent\\runs\\run_df12d4b195694436a5a40b208ccb9dba\\model\\case1_obhod.tpl"
+    },
+    {
+      "name": "final",
+      "location_id": "GT__BOUNDARY__MBSNU_AGZU_2__PIPE_1__NR2",
+      "value": 10.14667,
+      "unit": "KG/S",
+      "source": "C:\\Users\\Grigory Meleshko\\Desktop\\olga-agent2\\olga-agent2\\well-agent\\runs\\run_df12d4b195694436a5a40b208ccb9dba\\model\\case1_obhod.tpl"
+    },
+    {
+      "name": "min",
+      "location_id": "GT__BOUNDARY__MBSNU_AGZU_2__PIPE_1__NR2",
+      "value": 1.535687,
+      "unit": "KG/S",
+      "source": "C:\\Users\\Grigory Meleshko\\Desktop\\olga-agent2\\olga-agent2\\well-agent\\runs\\run_df12d4b195694436a5a40b208ccb9dba\\model\\case1_obhod.tpl"
+    },
+    {
+      "name": "max",
+      "location_id": "GT__BOUNDARY__MBSNU_AGZU_2__PIPE_1__NR2",
+      "value": 16.8887,
+      "unit": "KG/S",
+      "source": "C:\\Users\\Grigory Meleshko\\Desktop\\olga-agent2\\olga-agent2\\well-agent\\runs\\run_df12d4b195694436a5a40b208ccb9dba\\model\\case1_obhod.tpl"
+    },
+    {
+      "name": "initial",
+      "location_id": "GT__BOUNDARY__PUMP_TUBE_COPY__PIPE_1__NR2",
+      "value": -9.989051,
+      "unit": "KG/S",
+      "source": "C:\\Users\\Grigory Meleshko\\Desktop\\olga-agent2\\olga-agent2\\well-agent\\runs\\run_df12d4b195694436a5a40b208ccb9dba\\model\\case1_obhod.tpl"
+    },
+    {
+      "name": "final",
+      "location_id": "GT__BOUNDARY__PUMP_TUBE_COPY__PIPE_1__NR2",
+      "value": -3.344922e-08,
+      "unit": "KG/S",
+      "source": "C:\\Users\\Grigory Meleshko\\Desktop\\olga-agent2\\olga-agent2\\well-agent\\runs\\run_df12d4b195694436a5a40b208ccb9dba\\model\\case1_obhod.tpl"
+    },
+    {
+      "name": "min",
+      "location_id": "GT__BOUNDARY__PUMP_TUBE_COPY__PIPE_1__NR2",
+      "value": -10.21075,
+      "unit": "KG/S",
+      "source": "C:\\Users\\Grigory Meleshko\\Desktop\\olga-agent2\\olga-agent2\\well-agent\\runs\\run_df12d4b195694436a5a40b208ccb9dba\\model\\case1_obhod.tpl"
+    },
+    {
+      "name": "max",
+      "location_id": "GT__BOUNDARY__PUMP_TUBE_COPY__PIPE_1__NR2",
+      "value": 0.8656453,
+      "unit": "KG/S",
+      "source": "C:\\Users\\Grigory Meleshko\\Desktop\\olga-agent2\\olga-agent2\\well-agent\\runs\\run_df12d4b195694436a5a40b208ccb9dba\\model\\case1_obhod.tpl"
+    },
+    {
+      "name": "initial",
+      "location_id": "GT__BOUNDARY__MBSNU_TUBE__PIPE_1__NR2",
+      "value": 10.14664,
+      "unit": "KG/S",
+      "source": "C:\\Users\\Grigory Meleshko\\Desktop\\olga-agent2\\olga-agent2\\well-agent\\runs\\run_df12d4b195694436a5a40b208ccb9dba\\model\\case1_obhod.tpl"
+    },
+    {
+      "name": "final",
+      "location_id": "GT__BOUNDARY__MBSNU_TUBE__PIPE_1__NR2",
+      "value": 10.14667,
+      "unit": "KG/S",
+      "source": "C:\\Users\\Grigory Meleshko\\Desktop\\olga-agent2\\olga-agent2\\well-agent\\runs\\run_df12d4b195694436a5a40b208ccb9dba\\model\\case1_obhod.tpl"
+    },
+    {
+      "name": "min",
+      "location_id": "GT__BOUNDARY__MBSNU_TUBE__PIPE_1__NR2",
+      "value": 0.0,
+      "unit": "KG/S",
+      "source": "C:\\Users\\Grigory Meleshko\\Desktop\\olga-agent2\\olga-agent2\\well-agent\\runs\\run_df12d4b195694436a5a40b208ccb9dba\\model\\case1_obhod.tpl"
+    },
+    {
+      "name": "max",
+      "location_id": "GT__BOUNDARY__MBSNU_TUBE__PIPE_1__NR2",
+      "value": 15.66785,
+      "unit": "KG/S",
+      "source": "C:\\Users\\Grigory Meleshko\\Desktop\\olga-agent2\\olga-agent2\\well-agent\\runs\\run_df12d4b195694436a5a40b208ccb9dba\\model\\case1_obhod.tpl"
+    },
+    {
+      "name": "initial",
+      "location_id": "PT__SECTION__MBSNU_TUBE__PIPE_1__NR1",
+      "value": 605118.3,
+      "unit": "PA",
+      "source": "C:\\Users\\Grigory Meleshko\\Desktop\\olga-agent2\\olga-agent2\\well-agent\\runs\\run_df12d4b195694436a5a40b208ccb9dba\\model\\case1_obhod.tpl"
+    },
+    {
+      "name": "final",
+      "location_id": "PT__SECTION__MBSNU_TUBE__PIPE_1__NR1",
+      "value": 1204956.0,
+      "unit": "PA",
+      "source": "C:\\Users\\Grigory Meleshko\\Desktop\\olga-agent2\\olga-agent2\\well-agent\\runs\\run_df12d4b195694436a5a40b208ccb9dba\\model\\case1_obhod.tpl"
+    },
+    {
+      "name": "min",
+      "location_id": "PT__SECTION__MBSNU_TUBE__PIPE_1__NR1",
+      "value": 604473.4,
+      "unit": "PA",
+      "source": "C:\\Users\\Grigory Meleshko\\Desktop\\olga-agent2\\olga-agent2\\well-agent\\runs\\run_df12d4b195694436a5a40b208ccb9dba\\model\\case1_obhod.tpl"
+    },
+    {
+      "name": "max",
+      "location_id": "PT__SECTION__MBSNU_TUBE__PIPE_1__NR1",
+      "value": 1351939.0,
+      "unit": "PA",
+      "source": "C:\\Users\\Grigory Meleshko\\Desktop\\olga-agent2\\olga-agent2\\well-agent\\runs\\run_df12d4b195694436a5a40b208ccb9dba\\model\\case1_obhod.tpl"
+    },
+    {
+      "name": "initial",
+      "location_id": "PT__SECTION__MBSNU_AGZU_2__PIPE_1__NR1",
+      "value": 1081182.0,
+      "unit": "PA",
+      "source": "C:\\Users\\Grigory Meleshko\\Desktop\\olga-agent2\\olga-agent2\\well-agent\\runs\\run_df12d4b195694436a5a40b208ccb9dba\\model\\case1_obhod.tpl"
+    },
+    {
+      "name": "final",
+      "location_id": "PT__SECTION__MBSNU_AGZU_2__PIPE_1__NR1",
+      "value": 1191448.0,
+      "unit": "PA",
+      "source": "C:\\Users\\Grigory Meleshko\\Desktop\\olga-agent2\\olga-agent2\\well-agent\\runs\\run_df12d4b195694436a5a40b208ccb9dba\\model\\case1_obhod.tpl"
+    },
+    {
+      "name": "min",
+      "location_id": "PT__SECTION__MBSNU_AGZU_2__PIPE_1__NR1",
+      "value": 1043412.0,
+      "unit": "PA",
+      "source": "C:\\Users\\Grigory Meleshko\\Desktop\\olga-agent2\\olga-agent2\\well-agent\\runs\\run_df12d4b195694436a5a40b208ccb9dba\\model\\case1_obhod.tpl"
+    },
+    {
+      "name": "max",
+      "location_id": "PT__SECTION__MBSNU_AGZU_2__PIPE_1__NR1",
+      "value": 1339104.0,
+      "unit": "PA",
+      "source": "C:\\Users\\Grigory Meleshko\\Desktop\\olga-agent2\\olga-agent2\\well-agent\\runs\\run_df12d4b195694436a5a40b208ccb9dba\\model\\case1_obhod.tpl"
+    }
+  ],
+  "series": [],
+  "assessment": {
+    "status": "NOT_ASSESSED",
+    "reason": "Расчёт прочитан; допустимые давления и инженерные критерии не заданы.",
+    "warnings": [],
+    "transition_points": 6
+  },
+  "trend_catalog": {
+    "variables_count": 80,
+    "variable_names": [
+      "ACCLIQ",
+      "GG",
+      "GT",
+      "HOL",
+      "PT",
+      "QG",
+      "QLT",
+      "TM"
+    ],
+    "header": "'OLGA 2021.2.0.32322'"
+  },
+  "analyzer": "src.results:analyze_run"
+}
